@@ -1,0 +1,11 @@
+﻿Brand,Model,Memory,Storage,Memory_GB,Storage_GB,selling_price,original_price,rating,discount_amount,discount_pct,listings
+Apple,iPhone 13 Pro Max,6 GB,1 TB,6.0,1024.0,179900.0,,,,,4
+SAMSUNG,Fold 2 5G,12 GB,256 GB,12.0,256.0,169999.0,,,,,1
+Apple,iPhone 13 Pro,6 GB,1 TB,6.0,1024.0,169900.0,,,,,4
+Apple,iPhone 13 Pro Max,6 GB,512 GB,6.0,512.0,159900.0,,,,,4
+SAMSUNG,Galaxy Z Fold3 5G,12 GB,512 GB,12.0,512.0,157999.0,179999.0,4.4,22000.0,12.222290123834021,2
+Apple,iPhone 11 Pro Max,4GB,512 GB,4.0,512.0,150800.0,,4.7,,,3
+SAMSUNG,Galaxy Fold 2,12 GB,256 GB,12.0,256.0,149999.0,189999.0,3.0,40000.0,21.052742382854646,2
+SAMSUNG,Galaxy Z Fold3 5G,12 GB,256 GB,12.0,256.0,149999.0,171999.0,4.4,22000.0,12.790772039372323,1
+Apple,iPhone 12 Pro Max,,512 GB,,512.0,149900.0,,4.6,,,4
+Apple,iPhone 13 Pro,6 GB,512 GB,6.0,512.0,149900.0,,,,,4

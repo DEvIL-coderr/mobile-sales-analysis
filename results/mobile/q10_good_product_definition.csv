@@ -1,0 +1,2 @@
+﻿label,rule,median_rating_threshold,median_selling_price_threshold,good_product_count,variant_count
+Good_Product,average rating >= dataset median AND average selling price <= dataset median,4.3,13990.0,182,1172
